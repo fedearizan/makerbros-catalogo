@@ -1696,7 +1696,13 @@
       }
 
       sel.addEventListener("change", () => selectOrnament(sel.value));
-      selectOrnament(selectedOrnamentId);
+      // Portada inicial mostrando los 8 colgantes juntos (al elegir uno o escribir nombre, muestra el individual)
+      $("img-colgantes").src = "img/colgantes_coleccion_8.jpg";
+      $("img-colgantes").alt = "Colección completa de 8 colgantes navideños impresos en 3D";
+      $("stage-colgantes").dataset.zoomSrc = "img/colgantes_coleccion_8.jpg";
+      $("stage-colgantes").dataset.zoomCaption = "Colección completa: los 8 diseños reales impresos en 3D · 3,99 €/ud";
+      $("tag-colgante-name").textContent = "✨ Los 8 diseños reales";
+      $("in-colg-name").placeholder = `Ej. ${ORNAMENTS[0].sample} (nombre para ${ORNAMENTS[0].short})`;
     }
 
     function selectOrnament(id) {
