@@ -1,0 +1,2157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>MAKER BROS · Catálogo Navidad &amp; Reyes 3D Personalizado</title>
+  <meta name="description" content="Arma tu kit navideño impreso en 3D con el nombre de tu familia: Buzón Real de los Reyes Magos (19,99 €), Árbol de Navidad 3D (14,99 €) y Colgantes Personalizados (3,99 €/ud, mín. 5 uds). 15% DTO. a partir de 50 €.">
+  <meta property="og:title" content="MAKER BROS · Catálogo Navidad &amp; Reyes 3D">
+  <meta property="og:description" content="Piezas impresas en 3D personalizadas con tu nombre. 15% de descuento desde 50 €. Vista previa 3D gratuita antes de imprimir.">
+  <meta property="og:image" content="img/01_Buzon_Reyes_Hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131824;
+      --surface-2: #1a2132;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-gold: rgba(250, 204, 21, 0.45);
+      --ink: #f8fafc;
+      --ink-muted: #94a3b8;
+      --gold: #facc15;
+      --gold-ink: #0b1220;
+      --sky: #1abcfe;
+      --emerald: #22c55e;
+      --emerald-bg: rgba(34, 197, 94, 0.14);
+      --red: #e11d48;
+      --amber-bg: rgba(250, 204, 21, 0.12);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100dvh;
+      background:
+        radial-gradient(620px 320px at 50% -40px, rgba(250, 204, 21, 0.14), transparent 70%),
+        radial-gradient(500px 340px at 90% 15%, rgba(26, 188, 254, 0.09), transparent 70%),
+        var(--bg);
+      padding-block-end: 6.5rem;
+    }
+
+    .container {
+      width: min(100%, 1120px);
+      margin-inline: auto;
+      padding-inline: 1rem;
+    }
+
+    /* ---- PROMO TOP RIBBON ---- */
+    .promo-ribbon {
+      background: linear-gradient(90deg, #dc2626, #b91c1c 50%, #dc2626);
+      color: #fff;
+      text-align: center;
+      padding: 0.55rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      border-bottom: 1px solid rgba(250, 204, 21, 0.4);
+    }
+    .promo-ribbon span { color: var(--gold); }
+
+    /* ---- HEADER / HERO ---- */
+    .hero {
+      text-align: center;
+      padding-block: 1.5rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .brand-logo {
+      width: 144px;
+      height: auto;
+      filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.55));
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 4.5vw, 2.25rem);
+      line-height: 1.12;
+      font-weight: 800;
+      max-width: 24ch;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      max-width: 52ch;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-block-start: 0.25rem;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.36rem 0.75rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.77rem;
+      color: #e2e8f0;
+    }
+    .trust-pill b { color: var(--gold); }
+
+    /* ---- FILTER BAR ---- */
+    .filter-bar {
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      padding-block: 0.6rem;
+      margin-block: 0.4rem 1.1rem;
+      background: rgba(11, 14, 20, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-block: 1px solid var(--border);
+    }
+
+    .filter-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-scroll {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex-wrap: wrap;
+    }
+    .filter-scroll::-webkit-scrollbar { display: none; }
+
+    .chip {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0.48rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+    .chip:hover { border-color: var(--border-gold); }
+    .chip[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--gold-ink);
+      border-color: var(--gold);
+    }
+
+    .kit-top-btn {
+      appearance: none;
+      border: 1px solid var(--border-gold);
+      background: rgba(250, 204, 21, 0.14);
+      color: var(--gold);
+      padding: 0.48rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-variant-numeric: tabular-nums;
+      transition: background 140ms ease, transform 120ms ease;
+    }
+    .kit-top-btn:hover { background: rgba(250, 204, 21, 0.24); }
+    .kit-count-badge {
+      background: var(--gold);
+      color: var(--gold-ink);
+      min-width: 1.35rem;
+      height: 1.35rem;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      font-weight: 900;
+      padding-inline: 0.3rem;
+    }
+
+    /* ---- PRODUCT GRID ---- */
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.3rem;
+      margin-block-end: 1.75rem;
+    }
+
+    @media (min-width: 860px) {
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+      }
+      .product-card.full-span {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card[hidden] { display: none; }
+
+    /* ---- COLGANTES WIDE LAYOUT ON DESKTOP ---- */
+    @media (min-width: 860px) {
+      .colgantes-split {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+        align-items: stretch;
+      }
+      .colgantes-left {
+        border-right: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    /* ---- GALLERY ---- */
+    .gallery-stage {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #0e121b;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .gallery-stage img,
+    .gallery-stage canvas.live-mockup {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 280ms ease;
+    }
+    .gallery-stage canvas.live-mockup {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .gallery-stage:hover img,
+    .gallery-stage:hover canvas.live-mockup { transform: scale(1.03); }
+
+    .live-badge {
+      position: absolute;
+      bottom: 0.65rem;
+      left: 0.65rem;
+      padding: 0.26rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.9);
+      color: #052e16;
+      font-size: 0.68rem;
+      font-weight: 800;
+      pointer-events: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    /* ---- KIT PREVIEW MODAL ---- */
+    dialog.kit-modal {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      width: min(95vw, 920px);
+      max-height: 92dvh;
+      overflow: visible;
+    }
+    dialog.kit-modal::backdrop { background: rgba(5, 8, 14, 0.88); backdrop-filter: blur(8px); }
+    .kit-modal-shell {
+      background: var(--surface);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      max-height: 90dvh;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .kit-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.95rem 1.15rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .kit-modal-head h3 { margin: 0; font-size: 1.05rem; font-weight: 800; }
+    .kit-modal-note {
+      margin: 0;
+      padding: 0.6rem 1.15rem;
+      background: rgba(250, 204, 21, 0.08);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+    .kit-modal-grid {
+      padding: 1rem 1.15rem;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.9rem;
+      align-items: start;
+    }
+    .kit-preview-card {
+      background: #0d121d;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .kit-preview-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      flex-shrink: 0;
+      object-fit: cover;
+      display: block;
+    }
+    .kit-preview-meta {
+      padding: 0.65rem 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+    }
+    .kit-preview-meta strong { font-size: 0.85rem; color: var(--ink); }
+    .kit-preview-meta span { font-size: 0.76rem; color: var(--gold); font-weight: 700; }
+    .kit-modal-foot {
+      padding: 0.85rem 1.15rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .tag-corner {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.32rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(11, 18, 32, 0.9);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .price-float {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--gold-ink);
+      font-size: 0.95rem;
+      font-weight: 900;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 0.65rem;
+      right: 0.65rem;
+      padding: 0.28rem 0.55rem;
+      border-radius: 8px;
+      background: rgba(11, 18, 32, 0.8);
+      color: #e2e8f0;
+      font-size: 0.7rem;
+      pointer-events: none;
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 0.45rem;
+      padding: 0.65rem 0.9rem 0.25rem;
+      flex-wrap: wrap;
+    }
+
+    .thumb-btn {
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 56px;
+      height: 56px;
+      background: #0e121b;
+      cursor: pointer;
+      opacity: 0.68;
+      transition: opacity 140ms ease, border-color 140ms ease;
+    }
+    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-btn.active { border-color: var(--gold); opacity: 1; }
+
+    /* ---- 8 COLGANTES VISUAL PICKER GRID ---- */
+    .ornament-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.5rem;
+      padding: 0.75rem 0.9rem 0.9rem;
+    }
+
+    .ornament-tile {
+      appearance: none;
+      padding: 0.35rem;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: #0e131f;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+      transition: border-color 140ms ease, background 140ms ease, transform 120ms ease;
+    }
+    .ornament-tile:hover { border-color: var(--border-gold); transform: translateY(-1px); }
+    .ornament-tile.selected {
+      border-color: var(--gold);
+      background: rgba(250, 204, 21, 0.12);
+    }
+    .ornament-tile img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+    .ornament-tile span {
+      font-size: 0.7rem;
+      font-weight: 700;
+      line-height: 1.15;
+      text-align: center;
+    }
+
+    /* ---- CARD BODY ---- */
+    .card-body {
+      padding: 1rem 1.1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      flex: 1;
+    }
+
+    .card-head h2 {
+      margin: 0 0 0.28rem;
+      font-size: 1.18rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .card-sub {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+      line-height: 1.45;
+    }
+
+    .specs-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+      font-size: 0.83rem;
+      color: #cbd5e1;
+    }
+    .specs-list li { display: flex; gap: 0.45rem; align-items: flex-start; }
+    .specs-list .chk { color: var(--gold); font-weight: 800; flex-shrink: 0; }
+
+    /* ---- PERSONALIZER BOX ---- */
+    .personalizer {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .personalizer-title {
+      margin: 0;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+    }
+
+    .field-group { display: flex; flex-direction: column; gap: 0.3rem; }
+    .field-group label { font-size: 0.79rem; font-weight: 600; color: #e2e8f0; }
+
+    .field-group input[type="text"],
+    .field-group select {
+      width: 100%;
+      padding: 0.64rem 0.78rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: #0d121d;
+      color: var(--ink);
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 140ms ease;
+    }
+    .field-group input[type="text"]:focus,
+    .field-group select:focus { border-color: var(--gold); }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.83rem;
+      color: #e2e8f0;
+      cursor: pointer;
+    }
+    .toggle-row input { width: 1.1rem; height: 1.1rem; accent-color: var(--gold); }
+
+    .preview-pill {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      background: rgba(11, 18, 32, 0.7);
+      border: 1px solid rgba(250, 204, 21, 0.28);
+      padding: 0.5rem 0.7rem;
+      border-radius: 10px;
+      line-height: 1.35;
+    }
+    .preview-pill strong { color: var(--gold); }
+
+    .min-progress {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      padding: 0.6rem 0.75rem;
+      border-radius: 10px;
+      background: rgba(11, 18, 32, 0.75);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+    }
+    .min-progress.ok {
+      border-color: rgba(34, 197, 94, 0.45);
+      background: rgba(34, 197, 94, 0.1);
+      color: #bbf7d0;
+    }
+    .progress-track {
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--gold);
+      transition: width 220ms ease, background 220ms ease;
+    }
+    .progress-fill.ok { background: var(--emerald); }
+
+    /* ---- BUTTONS ---- */
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-block-start: auto;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      padding: 0.78rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      transition: transform 120ms ease, filter 140ms ease, opacity 140ms ease;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn:hover { filter: brightness(1.06); }
+    .btn:disabled, .btn[aria-disabled="true"] {
+      opacity: 0.45;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--gold-ink);
+      box-shadow: 0 8px 20px rgba(250, 204, 21, 0.22);
+    }
+    .btn-wa {
+      background: #22c55e;
+      color: #052e16;
+    }
+    .btn-ig {
+      background: linear-gradient(135deg, #f97316, #ec4899, #8b5cf6);
+      color: #fff;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    /* ---- KIT SUMMARY SECTION ---- */
+    .kit-section {
+      background: var(--surface);
+      border: 1.5px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-block-end: 1.5rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .kit-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .kit-header h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .discount-banner {
+      padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: var(--amber-bg);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+    }
+    .discount-banner.unlocked {
+      background: var(--emerald-bg);
+      border-color: rgba(34, 197, 94, 0.5);
+      color: #dcfce7;
+    }
+
+    .kit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .kit-empty {
+      text-align: center;
+      padding: 1.4rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+    }
+
+    .kit-item {
+      display: grid;
+      grid-template-columns: 52px 1fr auto;
+      gap: 0.7rem;
+      align-items: center;
+      padding: 0.55rem 0.7rem;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .kit-item img {
+      width: 52px;
+      height: 52px;
+      border-radius: 8px;
+      object-fit: cover;
+      display: block;
+    }
+    .kit-item-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      min-width: 0;
+    }
+    .kit-item-title {
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .kit-item-meta {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      word-break: break-word;
+    }
+    .kit-item-meta strong { color: var(--gold); }
+    .kit-item-right {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .kit-item-price {
+      font-size: 0.88rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .kit-remove-btn {
+      appearance: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(225, 29, 72, 0.14);
+      color: #fda4af;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .kit-remove-btn:hover { background: rgba(225, 29, 72, 0.28); }
+
+    .kit-warning {
+      padding: 0.7rem 0.9rem;
+      border-radius: 12px;
+      background: rgba(225, 29, 72, 0.14);
+      border: 1px solid rgba(225, 29, 72, 0.45);
+      color: #fecdd3;
+      font-size: 0.83rem;
+      line-height: 1.4;
+    }
+
+    .kit-totals {
+      background: #0d121d;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .tot-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .tot-row.discount { color: #4ade80; font-weight: 700; }
+    .tot-row.grand {
+      padding-top: 0.45rem;
+      margin-top: 0.2rem;
+      border-top: 1px solid var(--border);
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .summary-preview-box {
+      background: #0a0d14;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.8rem 0.9rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      line-height: 1.48;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .kit-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+    }
+    @media (min-width: 680px) {
+      .kit-actions { grid-template-columns: 1fr 1fr auto; }
+    }
+
+    /* ---- SECTIONS (HOW IT WORKS / FAQ) ---- */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-block-end: 1.35rem;
+    }
+    .section-card h3 {
+      margin: 0 0 0.9rem;
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 720px) {
+      .steps-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .step-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--gold-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 900;
+    }
+    .step-box strong { font-size: 0.9rem; }
+    .step-box p { margin: 0; font-size: 0.82rem; color: var(--ink-muted); line-height: 1.45; }
+
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-block: 0.75rem;
+    }
+    .faq-item:first-of-type { border-top: 0; padding-top: 0; }
+    .faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-item summary::after { content: "+"; color: var(--gold); font-size: 1.15rem; font-weight: 800; }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p { margin: 0.5rem 0 0; font-size: 0.84rem; color: var(--ink-muted); line-height: 1.5; }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      padding: 1.2rem 1rem 2rem;
+    }
+
+    /* ---- STICKY BOTTOM KIT BAR ---- */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-gold);
+      padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom));
+    }
+    .sticky-bar-inner {
+      width: min(100%, 1120px);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .sticky-summary {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .sticky-summary strong { font-size: 0.95rem; color: var(--gold); }
+    .sticky-summary span { font-size: 0.74rem; color: var(--ink-muted); }
+
+    /* ---- LIGHTBOX ---- */
+    dialog.lightbox {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      max-width: min(94vw, 760px);
+      max-height: 92dvh;
+      overflow: visible;
+    }
+    dialog.lightbox::backdrop { background: rgba(5, 8, 14, 0.86); backdrop-filter: blur(6px); }
+    .lightbox-wrap {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .lightbox-wrap img {
+      width: 100%;
+      max-height: 76dvh;
+      object-fit: contain;
+      display: block;
+      background: #0b0e14;
+    }
+    .lightbox-caption {
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      color: #e2e8f0;
+      text-align: center;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 0.6rem;
+      right: 0.6rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(11, 14, 20, 0.85);
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    /* ---- TOAST ---- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 5.2rem;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--gold);
+      color: var(--gold-ink);
+      padding: 0.65rem 1.05rem;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 800;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 60;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      max-width: 90vw;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="promo-ribbon">
+    🎁 <span>15% DE DESCUENTO</span> en toda tu compra a partir de <span>50 €</span> · Arma tu kit y envíanoslo por WhatsApp o DM
+  </div>
+
+  <header class="hero container">
+    <img src="img/logo-makerbros.png" alt="MAKER BROS" class="brand-logo" width="144" height="144">
+    <span class="hero-badge">🎄 Colección Navidad &amp; Reyes 2026</span>
+    <h1>Arma tu kit navideño impreso en 3D con el nombre de tu familia</h1>
+    <p>Elige cada colgante con su diseño y nombre propio, añade el Buzón de los Reyes o el Árbol 3D y genera tu <strong>resumen listo para WhatsApp o Instagram DM</strong>.</p>
+    <div class="trust-strip">
+      <span class="trust-pill"><b>✓</b> Vista previa 3D antes de imprimir</span>
+      <span class="trust-pill"><b>✓</b> Pago fácil por Bizum</span>
+      <span class="trust-pill"><b>✓</b> 15% DTO. desde 50 €</span>
+    </div>
+  </header>
+
+  <nav class="filter-bar" aria-label="Filtrar productos">
+    <div class="container filter-inner">
+      <div class="filter-scroll">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">✨ Todos (3)</button>
+        <button type="button" class="chip" data-filter="colgantes" aria-pressed="false">🐾 Colgantes · 3,99 €/ud</button>
+        <button type="button" class="chip" data-filter="buzon" aria-pressed="false">👑 Buzón Reyes · 19,99 €</button>
+        <button type="button" class="chip" data-filter="arbol" aria-pressed="false">🎄 Árbol 3D · 14,99 €</button>
+      </div>
+      <button type="button" class="kit-top-btn" id="jump-to-kit">
+        🛒 Mi Kit <span class="kit-count-badge" id="top-kit-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="products-grid" id="catalog-grid">
+
+      <!-- ==================== PRODUCTO 01: COLGANTES NAVIDEÑOS (8 DISEÑOS REALES) ==================== -->
+      <article class="product-card full-span" data-product="colgantes">
+        <div class="colgantes-split">
+          <div class="colgantes-left">
+            <div class="gallery-stage" id="stage-colgantes" data-zoom-src="img/colgante_patita.jpg" data-zoom-caption="Patita con gorro — Modelo 3D real que imprimimos (ej. Kora)">
+              <img id="img-colgantes" src="img/colgante_patita.jpg" alt="Colgante navideño 3D personalizado — Patita con gorro" width="800" height="800" fetchpriority="high">
+              <canvas id="canvas-colgantes" class="live-mockup" width="640" height="640" hidden></canvas>
+              <span class="tag-corner" id="tag-colgante-name">🐾 Patita con gorro</span>
+              <span class="price-float">3,99 € / ud</span>
+              <span class="live-badge" id="live-badge-colgantes" hidden>✨ Vista previa con tu nombre</span>
+              <span class="zoom-hint">🔍 Ampliar</span>
+            </div>
+
+            <!-- 8 diseños con renders 100% fieles a la impresión 3D real -->
+            <div class="ornament-picker-grid" id="ornament-grid" role="radiogroup" aria-label="Elige el diseño del colgante"></div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-head">
+              <h2>Colgantes Navideños Personalizados (8 Diseños)</h2>
+              <p class="card-sub">Imágenes reales de nuestros modelos 3D tal como salen de la impresora. <strong>Pedido mínimo de 5 colgantes</strong> — o llévate <strong>desde 1 unidad</strong> si añades un Buzón o Árbol y tu pedido supera <strong>19,99 €</strong>.</p>
+            </div>
+
+            <ul class="specs-list">
+              <li><span class="chk">✓</span><span><strong>3,99 € por unidad</strong> · Mín. 5 uds solo en colgantes (o <strong>sin mínimo</strong> si añades otro producto y superas 19,99 €).</span></li>
+              <li><span class="chk">✓</span><span>Elige diseño y nombre individual para cada miembro de la familia o mascota.</span></li>
+              <li><span class="chk">✓</span><span>8 modelos disponibles: 7 diseños multicolor (~10 cm) + Bola 3D hueca reforzada (7 cm).</span></li>
+              <li><span class="chk">✓</span><span>Acumulan para el <strong>15% de descuento</strong> al superar 50 € en tu kit total.</span></li>
+            </ul>
+
+            <div class="personalizer">
+              <p class="personalizer-title">Añade colgantes uno a uno (diseño + nombre distinto)</p>
+              <div class="field-group">
+                <label for="in-colg-design">1. Diseño seleccionado</label>
+                <select id="in-colg-design"></select>
+              </div>
+              <div class="field-group">
+                <label for="in-colg-name">2. Nombre para este colgante</label>
+                <input type="text" id="in-colg-name" value="" maxlength="20" placeholder="Ej. Kora, Sofía, Ana, Martín...">
+              </div>
+
+              <div class="min-progress" id="colg-min-box">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                  <span id="colg-min-text">Pedido mínimo de colgantes: 0 / 5 unidades</span>
+                  <strong id="colg-min-badge">3,99 €/ud</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="colg-min-bar" style="width:0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cta-stack">
+              <button type="button" class="btn btn-gold" id="btn-add-colgante">
+                + Añadir este colgante a mi kit (3,99 €)
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PRODUCTO 02: BUZÓN REYES MAGOS ==================== -->
+      <article class="product-card" data-product="buzon">
+        <div class="gallery-stage" id="stage-buzon" data-zoom-src="img/01_Buzon_Reyes_Hero.jpg" data-zoom-caption="Buzón Real de los Reyes Magos — Rojo rubí con corona dorada">
+          <img id="img-buzon" src="img/01_Buzon_Reyes_Hero.jpg" alt="Buzón Real de los Reyes Magos impreso en 3D personalizado con nombre" width="1080" height="1080" loading="lazy">
+          <canvas id="canvas-buzon" class="live-mockup" width="640" height="640" hidden></canvas>
+          <span class="tag-corner">⭐ Más vendido</span>
+          <span class="price-float" id="price-buzon">19,99 €</span>
+          <span class="live-badge" id="live-badge-buzon" hidden>✨ Vista previa con tu nombre</span>
+          <span class="zoom-hint">🔍 Ampliar</span>
+        </div>
+        <div class="thumbs" data-target="img-buzon">
+          <button type="button" class="thumb-btn active" data-src="img/01_Buzon_Reyes_Hero.jpg" data-caption="Buzón Real de los Reyes Magos — Vista principal">
+            <img src="img/01_Buzon_Reyes_Hero.jpg" alt="Vista principal Buzón Reyes Magos" loading="lazy">
+          </button>
+          <button type="button" class="thumb-btn" data-src="img/02_Buzon_Reyes_Detalle_Personalizacion.jpg" data-caption="Detalle de personalización en 3D (Sofía y Lucas)">
+            <img src="img/02_Buzon_Reyes_Detalle_Personalizacion.jpg" alt="Detalle personalización Buzón" loading="lazy">
+          </button>
+          <button type="button" class="thumb-btn" data-src="img/03_Buzon_Reyes_En_Uso.jpg" data-caption="El ritual de dejar la carta a los Reyes Magos">
+            <img src="img/03_Buzon_Reyes_En_Uso.jpg" alt="Buzón Reyes Magos en uso" loading="lazy">
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h2>Buzón Real de los Reyes Magos</h2>
+            <p class="card-sub">El rincón mágico para que los peques depositen su carta a Melchor, Gaspar y Baltasar cada Navidad.</p>
+          </div>
+
+          <ul class="specs-list">
+            <li><span class="chk">✓</span><span>Personalizado con el nombre de tu peque o tu familia (tildes y Ñ).</span></li>
+            <li><span class="chk">✓</span><span>Tapa superior desmontable para guardar las cartas de recuerdo.</span></li>
+            <li><span class="chk">✓</span><span>Acabado PLA mate 3D rojo rubí + corona dorada · 11,4 × 7,4 × 15,4 cm.</span></li>
+          </ul>
+
+          <div class="personalizer">
+            <p class="personalizer-title">Personaliza tu buzón (se previsualiza arriba)</p>
+            <div class="field-group">
+              <label for="in-buzon-name">Nombre en la placa azul</label>
+              <input type="text" id="in-buzon-name" value="MATEO" maxlength="20" placeholder="Ej. MATEO o FAMILIA PÉREZ">
+            </div>
+            <div class="field-group">
+              <label for="in-buzon-footer">Mensaje inferior dorado (editable)</label>
+              <input type="text" id="in-buzon-footer" value="ORIENTE · 2026" maxlength="22" placeholder="Ej. ORIENTE · 2026 o NAVIDAD 2026">
+            </div>
+            <div class="preview-pill" id="prev-buzon">
+              Placa: <strong>MATEO</strong> · Inferior: <strong>ORIENTE · 2026</strong>
+            </div>
+          </div>
+
+          <div class="cta-stack">
+            <button type="button" class="btn btn-gold" id="btn-add-buzon">
+              + Añadir Buzón a mi kit (19,99 €)
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PRODUCTO 03: ÁRBOL DE NAVIDAD PERSONALIZADO ==================== -->
+      <article class="product-card" data-product="arbol">
+        <div class="gallery-stage" id="stage-arbol" data-zoom-src="img/04_Arbol_Navidad_Hero.jpg" data-zoom-caption="Árbol de Navidad Personalizado 3D — Nombre en relieve dorado">
+          <img id="img-arbol" src="img/04_Arbol_Navidad_Hero.jpg" alt="Árbol de Navidad personalizado impreso en 3D con nombre Familia Pérez" width="1080" height="1080" loading="lazy">
+          <canvas id="canvas-arbol" class="live-mockup" width="640" height="640" hidden></canvas>
+          <span class="tag-corner">🎄 Envío incluido</span>
+          <span class="price-float" id="price-arbol">14,99 €</span>
+          <span class="live-badge" id="live-badge-arbol" hidden>✨ Vista previa con tu nombre</span>
+          <span class="zoom-hint">🔍 Ampliar</span>
+        </div>
+        <div class="thumbs" data-target="img-arbol">
+          <button type="button" class="thumb-btn active" data-src="img/04_Arbol_Navidad_Hero.jpg" data-caption="Árbol de Navidad Personalizado 3D — Vista frontal">
+            <img src="img/04_Arbol_Navidad_Hero.jpg" alt="Vista principal Árbol 3D" loading="lazy">
+          </button>
+          <button type="button" class="thumb-btn" data-src="img/05_Arbol_Navidad_Detalle_Nombre.jpg" data-caption="Detalle del nombre en relieve dorado en la base">
+            <img src="img/05_Arbol_Navidad_Detalle_Nombre.jpg" alt="Detalle nombre curvo dorado" loading="lazy">
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h2>Árbol de Navidad Personalizado</h2>
+            <p class="card-sub">Decoración de sobremesa impresa en 3D con tu apellido o mensaje en relieve dorado sobre la base efecto madera.</p>
+          </div>
+
+          <ul class="specs-list">
+            <li><span class="chk">✓</span><span>Nombre curvo en relieve dorado en la base (hasta 40 caracteres).</span></li>
+            <li><span class="chk">✓</span><span>Estrella superior dorada desmontable · 14 cm de altura.</span></li>
+            <li><span class="chk">✓</span><span><strong>Envío incluido en el precio</strong> · Diseño previo antes de imprimir.</span></li>
+          </ul>
+
+          <div class="personalizer">
+            <p class="personalizer-title">Personaliza tu árbol</p>
+            <div class="field-group">
+              <label for="in-arbol-name">Nombre en la base</label>
+              <input type="text" id="in-arbol-name" value="Familia Pérez" maxlength="40" placeholder="Ej. Familia Pérez · Navidad 2026">
+            </div>
+            <label class="toggle-row" for="in-arbol-star">
+              <span>★ Incluir estrella dorada desmontable</span>
+              <input type="checkbox" id="in-arbol-star" checked>
+            </label>
+            <div class="preview-pill" id="prev-arbol">
+              Base dorada: <strong>Familia Pérez</strong> · Con estrella
+            </div>
+          </div>
+
+          <div class="cta-stack">
+            <button type="button" class="btn btn-gold" id="btn-add-arbol">
+              + Añadir Árbol a mi kit (14,99 €)
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ==================== CONSTRUCTOR DE KIT & RESUMEN WHATSAPP / DM ==================== -->
+    <section class="kit-section" id="mi-kit" aria-label="Resumen de tu kit personalizado">
+      <div class="kit-header">
+        <h3>🛒 Tu Kit Personalizado</h3>
+        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+          <button type="button" class="btn btn-gold" id="btn-preview-kit" style="padding:0.45rem 0.85rem; font-size:0.8rem;" hidden>
+            ✨ Ver cómo quedan mis productos
+          </button>
+          <button type="button" class="btn btn-ghost" id="btn-clear-kit" style="padding:0.42rem 0.75rem; font-size:0.78rem;" hidden>
+            Vaciar kit
+          </button>
+        </div>
+      </div>
+
+      <div class="discount-banner" id="discount-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+          <span id="discount-text">🎁 Añade <strong>50,00 €</strong> o más en tu kit para desbloquear un <strong>15% de descuento</strong> en toda tu compra.</span>
+          <strong id="discount-pct" style="color:var(--gold);">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="discount-bar" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="kit-list" id="kit-list"></div>
+
+      <div class="kit-warning" id="kit-min-warning" hidden></div>
+
+      <div class="kit-totals" id="kit-totals" hidden>
+        <div class="tot-row">
+          <span>Subtotal</span>
+          <span id="tot-subtotal">0,00 €</span>
+        </div>
+        <div class="tot-row discount" id="tot-discount-row" hidden>
+          <span>Descuento 15% (compra ≥ 50 €)</span>
+          <span id="tot-discount">-0,00 €</span>
+        </div>
+        <div class="tot-row grand">
+          <span>TOTAL ESTIMADO</span>
+          <span id="tot-final">0,00 €</span>
+        </div>
+      </div>
+
+      <div id="summary-wrap" hidden>
+        <p class="personalizer-title" style="margin-bottom:0.4rem;">Resumen exacto que se enviará a Maker Bros</p>
+        <div class="summary-preview-box" id="summary-preview"></div>
+      </div>
+
+      <div class="kit-actions">
+        <a href="#" class="btn btn-wa" id="btn-send-wa" aria-disabled="true">💬 Enviar resumen por WhatsApp</a>
+        <button type="button" class="btn btn-ig" id="btn-send-ig" disabled>📩 Copiar resumen e ir a Instagram DM</button>
+        <button type="button" class="btn btn-ghost" id="btn-copy-only" disabled>📋 Copiar texto</button>
+      </div>
+    </section>
+
+    <!-- ==================== CÓMO FUNCIONA ==================== -->
+    <section class="section-card">
+      <h3>Cómo pedir tu kit en 3 pasos súper sencillos</h3>
+      <div class="steps-grid">
+        <div class="step-box">
+          <span class="step-num">1</span>
+          <strong>Arma tu kit arriba</strong>
+          <p>Añade tus colgantes (mínimo 5, cada uno con su diseño y nombre), un Buzón o un Árbol 3D. Si pasas de 50 € se aplica 15% DTO.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">2</span>
+          <strong>Envíanos tu resumen</strong>
+          <p>Pulsa WhatsApp o Instagram DM y envíanos el mensaje automático con todos tus nombres. Te mandamos la vista previa 3D gratuita.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">3</span>
+          <strong>Bizum, impresión y envío</strong>
+          <p>Cuando apruebes el boceto, confirmas por Bizum, lo imprimimos con mimo en Barcelona y te lo enviamos a casa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PREGUNTAS FRECUENTES ==================== -->
+    <section class="section-card">
+      <h3>Preguntas frecuentes</h3>
+      <details class="faq-item" open>
+        <summary>¿Puedo elegir diseños y nombres diferentes en los colgantes?</summary>
+        <p>¡Sí! Cada colgante cuesta <strong>3,99 €</strong> y puedes combinar los 8 diseños con nombres distintos. Si pides solo colgantes, el mínimo es de <strong>5 unidades (19,95 €)</strong>; si añades también un Buzón o un Árbol y tu pedido supera <strong>19,99 €</strong>, puedes añadir la cantidad de colgantes que quieras (desde 1 unidad).</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo funciona el 15% de descuento?</summary>
+        <p>En cuanto tu kit alcanza o supera los <strong>50,00 €</strong> (sumando colgantes, Buzón Reyes Magos y/o Árbol de Navidad), el catálogo aplica automáticamente un <strong>15% de descuento</strong> sobre el total de la compra.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo se realiza el pago y el envío?</summary>
+        <p>Pago rápido por <strong>Bizum</strong> una vez que apruebas la vista previa 3D de tus piezas. Enviamos a toda España y también entregamos en mano en <strong>Barcelona y L'Hospitalet</strong>.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <strong>MAKER BROS</strong> · Impresión 3D Personalizada · Barcelona, España
+  </footer>
+
+  <!-- Sticky Bottom Kit Bar -->
+  <div class="sticky-bar" aria-label="Resumen rápido del kit">
+    <div class="sticky-bar-inner">
+      <div class="sticky-summary">
+        <strong id="sticky-total">Tu kit: 0 artículos · 0,00 €</strong>
+        <span id="sticky-sub">15% DTO. automático desde 50 €</span>
+      </div>
+      <button type="button" class="btn btn-gold" id="sticky-open-kit" style="padding:0.62rem 1.05rem; font-size:0.84rem;">
+        Ver resumen ↓
+      </button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <dialog class="lightbox" id="photo-lightbox" closedby="any" aria-label="Vista ampliada del producto">
+    <div class="lightbox-wrap">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </dialog>
+
+  <!-- Kit Personalized Preview Modal -->
+  <dialog class="kit-modal" id="kit-preview-modal" closedby="any" aria-label="Vista previa personalizada de tu kit">
+    <div class="kit-modal-shell">
+      <div class="kit-modal-head">
+        <h3>✨ Así se verían tus productos con tus nombres</h3>
+        <button type="button" class="lightbox-close" id="kit-modal-close" style="position:static;" aria-label="Cerrar">✕</button>
+      </div>
+      <p class="kit-modal-note">Vista previa orientativa en vivo sobre nuestras fotos reales. Antes de imprimir nada te enviaremos el render 3D definitivo por WhatsApp o DM.</p>
+      <div class="kit-modal-grid" id="kit-modal-grid"></div>
+      <div class="kit-modal-foot">
+        <strong id="kit-modal-total" style="color:var(--gold); font-size:0.98rem;"></strong>
+        <button type="button" class="btn btn-gold" id="kit-modal-done" style="padding:0.55rem 1rem; font-size:0.84rem;">
+          Listo, volver al resumen
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURACIÓN DE MAKER BROS (EDITA AQUÍ TU WHATSAPP E INSTAGRAM)
+    // =========================================================================
+    const STORE_CONFIG = {
+      whatsappPhone: "34684483477",     // +34 684483477
+      instagramHandle: "maker.bros_",   // @maker.bros_
+      prices: {
+        colgante: 3.99,
+        buzon: 19.99,
+        arbol: 14.99,
+      },
+      colgantesMinQty: 5,
+      discountThreshold: 50.0,
+      discountRate: 0.15,
+    };
+
+    const ORNAMENTS = [
+      { id: "patita",  label: "Patita con gorro",  short: "Patita",  emoji: "🐾", img: "img/colgante_patita.jpg",  sample: "Kora" },
+      { id: "reno",    label: "Reno con bufanda",  short: "Reno",    emoji: "🦌", img: "img/colgante_reno.jpg",    sample: "Sofía" },
+      { id: "corona",  label: "Corona con moño",   short: "Corona",  emoji: "🎀", img: "img/colgante_corona.jpg",  sample: "Lucía" },
+      { id: "bola",    label: "Bola 3D hueca",     short: "Bola 3D", emoji: "🔴", img: "img/colgante_bola.jpg",    sample: "Ana" },
+      { id: "caganer", label: "Caganer chibi",     short: "Caganer", emoji: "🧑‍🎄", img: "img/colgante_caganer.jpg", sample: "Martín" },
+      { id: "arbol",   label: "Árbol de Navidad",  short: "Árbol",   emoji: "🎄", img: "img/colgante_arbol.jpg",   sample: "Lucas" },
+      { id: "copos",   label: "Copos y nombre",    short: "Copos",   emoji: "❄️", img: "img/colgante_copos.jpg",   sample: "Elena" },
+      { id: "media",   label: "Media navideña",    short: "Media",   emoji: "🧦", img: "img/colgante_media.jpg",   sample: "Mateo" },
+    ];
+
+    const eur = (n) => `${n.toFixed(2).replace(".", ",")} €`;
+    const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const $ = (id) => document.getElementById(id);
+
+    // Estado del kit personalizado (persiste en localStorage para que el cliente no pierda su selección)
+    let kitItems = [];
+    let selectedOrnamentId = ORNAMENTS[0].id;
+
+    try {
+      const saved = JSON.parse(localStorage.getItem("makerbros_kit_v2") || "[]");
+      if (Array.isArray(saved)) kitItems = saved;
+    } catch {}
+
+    function saveKit() {
+      try { localStorage.setItem("makerbros_kit_v2", JSON.stringify(kitItems)); } catch {}
+    }
+
+    function showToast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    function waUrl(text) {
+      const phone = String(STORE_CONFIG.whatsappPhone || "").replace(/\D/g, "");
+      const base = phone ? `https://wa.me/${phone}` : "https://wa.me/";
+      return `${base}?text=${encodeURIComponent(text)}`;
+    }
+
+    function igUrl() {
+      const handle = String(STORE_CONFIG.instagramHandle || "makerbros").replace(/^@/, "");
+      return `https://instagram.com/${handle}`;
+    }
+
+    // =========================================================================
+    // MOTOR DE VISTA PREVIA PERSONALIZADA EN VIVO (CANVAS SOBRE FOTOS REALES)
+    // =========================================================================
+    const IMG_CACHE = new Map();
+    function loadImg(src) {
+      if (IMG_CACHE.has(src)) return IMG_CACHE.get(src);
+      const p = new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = () => resolve(null);
+        im.src = src;
+      });
+      IMG_CACHE.set(src, p);
+      return p;
+    }
+
+    // Zonas calibradas (coordenadas 0..1) sobre las fotos reales de los 8 colgantes
+    const ORNAMENT_ZONES = {
+      patita:  { cx: 0.515, cy: 0.675, w: 0.43, h: 0.19, bg: "#79482c", fg: "#ecc23c", stroke: "#5c3d0c", font: "Pacifico", maxPx: 74 },
+      reno:    { cx: 0.518, cy: 0.720, w: 0.30, h: 0.13, bg: "#d92c26", fg: "#f7f3ea", stroke: "#8f1916", font: "Pacifico", maxPx: 54 },
+      corona:  { cx: 0.515, cy: 0.525, w: 0.40, h: 0.14, bg: "#295533", fg: "#f6f6f2", stroke: "#17331e", font: "Pacifico", maxPx: 60 },
+      bola:    { cx: 0.530, cy: 0.700, w: 0.40, h: 0.15, bg: "#c8972b", fg: "#f5d35e", stroke: "#7a5810", font: "Pacifico", maxPx: 64, metallicBand: true },
+      caganer: { cx: 0.515, cy: 0.818, w: 0.58, h: 0.15, bg: "#d62d24", fg: "#f7f5f0", stroke: "#8a1b16", font: "Pacifico", maxPx: 66 },
+      arbol:   { cx: 0.515, cy: 0.528, w: 0.46, h: 0.13, bg: "#245431", fg: "#f6f2e8", stroke: "#14301b", font: "Pacifico", maxPx: 58 },
+      copos:   { cx: 0.505, cy: 0.545, w: 0.54, h: 0.16, bg: "rgba(25, 36, 26, 0.76)", fg: "#efc03f", stroke: "#694c0d", font: "Pacifico", maxPx: 66, softBg: true },
+      media:   { cx: 0.578, cy: 0.278, w: 0.34, h: 0.12, bg: "#2e5a37", fg: "#f5f4ef", stroke: "#18331e", font: "Pacifico", maxPx: 52 },
+    };
+
+    function drawRoundedPatch(ctx, x, y, w, h, r, fill, blur = 8) {
+      ctx.save();
+      ctx.filter = `blur(${blur}px)`;
+      ctx.fillStyle = fill;
+      ctx.beginPath();
+      ctx.roundRect(x - w / 2, y - h / 2, w, h, r);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function draw3DReliefText(ctx, text, x, y, maxW, fontFamily, maxPx, fill, stroke, bold = false) {
+      ctx.save();
+      let sz = maxPx;
+      const fontSpec = (s) => bold
+        ? `900 ${s}px -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", sans-serif`
+        : `${s}px "${fontFamily}", cursive, sans-serif`;
+      while (sz > 16) {
+        ctx.font = fontSpec(sz);
+        if (ctx.measureText(text).width <= maxW) break;
+        sz -= 2;
+      }
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      // Sombra de extrusión 3D
+      ctx.shadowColor = "rgba(0,0,0,0.48)";
+      ctx.shadowBlur = 5;
+      ctx.shadowOffsetX = 1.5;
+      ctx.shadowOffsetY = 3.5;
+      ctx.lineWidth = Math.max(2, sz * 0.055);
+      ctx.strokeStyle = stroke;
+      ctx.lineJoin = "round";
+      ctx.strokeText(text, x, y);
+      // Cara superior con relieve
+      ctx.shadowColor = "transparent";
+      ctx.fillStyle = fill;
+      ctx.fillText(text, x, y);
+      ctx.restore();
+    }
+
+    function drawCurvedTreeText(ctx, text, S) {
+      // Cubrir suavemente el texto original curvo en la base marrón
+      ctx.save();
+      ctx.filter = "blur(6px)";
+      ctx.strokeStyle = "#5f3e28";
+      ctx.lineWidth = S * 0.068;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.ellipse(S * 0.50, S * 0.772, S * 0.225, S * 0.082, 0, 0.16 * Math.PI, 0.84 * Math.PI);
+      ctx.stroke();
+      ctx.restore();
+
+      // Dibujar cada carácter siguiendo el arco elíptico de la base
+      const chars = [...text];
+      const maxArcSpan = 1.18; // radianes de arco disponible
+      let fontSize = Math.min(34, Math.max(17, Math.round(360 / Math.max(10, chars.length))));
+      ctx.save();
+      ctx.font = `800 ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+      const widths = chars.map((ch) => Math.max(fontSize * 0.36, ctx.measureText(ch).width * 0.92));
+      const totalW = widths.reduce((a, b) => a + b, 0);
+      const rx = S * 0.225, ry = S * 0.080;
+      const cx = S * 0.50, cy = S * 0.768;
+      const span = Math.min(maxArcSpan, totalW / (rx * 1.05));
+      let acc = 0;
+
+      for (let i = 0; i < chars.length; i++) {
+        const midFrac = (acc + widths[i] / 2) / Math.max(1, totalW);
+        acc += widths[i];
+        // En el borde inferior de la elipse: ángulo va de (PI/2 + span/2) izquierda a (PI/2 - span/2) derecha
+        const ang = (Math.PI / 2 + span / 2) - midFrac * span;
+        const px = cx + rx * Math.cos(ang);
+        const py = cy + ry * Math.sin(ang);
+        // Tangente a la elipse (de izquierda a derecha)
+        const dx = rx * Math.sin(ang);
+        const dy = -ry * Math.cos(ang);
+        const rot = Math.atan2(dy, dx);
+
+        ctx.save();
+        ctx.translate(px, py);
+        ctx.rotate(rot);
+        ctx.scale(1, 0.78); // escorzo de perspectiva sobre la base
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.shadowColor = "rgba(24, 12, 4, 0.72)";
+        ctx.shadowBlur = 3;
+        ctx.shadowOffsetY = 2.5;
+        ctx.lineWidth = 2.4;
+        ctx.strokeStyle = "#7a5310";
+        ctx.strokeText(chars[i], 0, 0);
+        ctx.shadowColor = "transparent";
+        ctx.fillStyle = "#f2c641";
+        ctx.fillText(chars[i], 0, 0);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+
+    async function renderProductMockup(canvas, spec) {
+      const S = canvas.width || 640;
+      const ctx = canvas.getContext("2d");
+      const im = await loadImg(spec.img);
+      if (!im) return false;
+      ctx.clearRect(0, 0, S, S);
+      ctx.drawImage(im, 0, 0, S, S);
+
+      if (spec.type === "buzon") {
+        const topName = (spec.name || "MATEO").toUpperCase();
+        const footTxt = (spec.footerText || "ORIENTE · 2026").toUpperCase();
+
+        // 1. Placa azul del nombre (inclinación fiel a la perspectiva del buzón)
+        ctx.save();
+        ctx.translate(S * 0.556, S * 0.652);
+        ctx.rotate(-5.8 * Math.PI / 180);
+        const grad = ctx.createLinearGradient(0, -S * 0.045, 0, S * 0.045);
+        grad.addColorStop(0, "#19355a");
+        grad.addColorStop(1, "#224470");
+        ctx.fillStyle = grad;
+        ctx.fillRect(-S * 0.165, -S * 0.042, S * 0.33, S * 0.084);
+        draw3DReliefText(ctx, topName, 0, 2, S * 0.30, "-apple-system, BlinkMacSystemFont, sans-serif", 42, "#f8fafc", "#0f1e33", true);
+        ctx.restore();
+
+        // 2. Mensaje inferior dorado ("ORIENTE · 2026" editable)
+        ctx.save();
+        ctx.translate(S * 0.554, S * 0.773);
+        ctx.rotate(-6.4 * Math.PI / 180);
+        drawRoundedPatch(ctx, 0, 0, S * 0.30, S * 0.052, 8, "#c22423", 5);
+        draw3DReliefText(ctx, footTxt, 0, 1, S * 0.28, "-apple-system, BlinkMacSystemFont, sans-serif", 22, "#facc15", "#7c4a08", true);
+        ctx.restore();
+        return true;
+      }
+
+      if (spec.type === "arbol") {
+        drawCurvedTreeText(ctx, spec.name || "Familia Pérez", S);
+        return true;
+      }
+
+      if (spec.type === "colgante") {
+        const z = ORNAMENT_ZONES[spec.designId] || ORNAMENT_ZONES.patita;
+        const cx = S * z.cx, cy = S * z.cy, w = S * z.w, h = S * z.h;
+        if (z.metallicBand) {
+          const g = ctx.createLinearGradient(cx - w / 2, cy, cx + w / 2, cy);
+          g.addColorStop(0, "#b88721");
+          g.addColorStop(0.5, "#dfc054");
+          g.addColorStop(1, "#b4811d");
+          drawRoundedPatch(ctx, cx, cy, w, h, 18, g, 7);
+        } else {
+          drawRoundedPatch(ctx, cx, cy, w, h, 22, z.bg, z.softBg ? 12 : 7);
+        }
+        draw3DReliefText(ctx, spec.name || "", cx, cy + 2, w * 0.92, z.font, z.maxPx, z.fg, z.stroke, false);
+        return true;
+      }
+      return false;
+    }
+
+    async function makePreviewDataUrl(spec, size = 480) {
+      const c = document.createElement("canvas");
+      c.width = size; c.height = size;
+      await renderProductMockup(c, spec);
+      try { return c.toDataURL("image/jpeg", 0.88); } catch { return spec.img; }
+    }
+
+    // ---- Actualizar vistas previas en vivo en las 3 tarjetas ----
+    let activeBuzonThumb = "img/01_Buzon_Reyes_Hero.jpg";
+    let activeArbolThumb = "img/04_Arbol_Navidad_Hero.jpg";
+
+    async function refreshLivePreviews() {
+      // 1. Colgante en vivo (si escribió un nombre distinto al ejemplo)
+      const o = ORNAMENTS.find((x) => x.id === selectedOrnamentId) || ORNAMENTS[0];
+      const cName = ($("in-colg-name").value || "").trim();
+      const cCanvas = $("canvas-colgantes");
+      if (cName && cName.toLowerCase() !== o.sample.toLowerCase()) {
+        await renderProductMockup(cCanvas, { type: "colgante", designId: o.id, name: cName, img: o.img });
+        cCanvas.hidden = false;
+        $("live-badge-colgantes").hidden = false;
+      } else {
+        cCanvas.hidden = true;
+        $("live-badge-colgantes").hidden = true;
+      }
+
+      // 2. Buzón en vivo (si está en la foto principal y cambió nombre o mensaje inferior)
+      const bName = ($("in-buzon-name").value || "").trim();
+      const bFoot = ($("in-buzon-footer").value || "").trim();
+      const bCanvas = $("canvas-buzon");
+      const bModified = (bName && bName.toUpperCase() !== "MATEO") || (bFoot && bFoot.toUpperCase() !== "ORIENTE · 2026");
+      if (activeBuzonThumb === "img/01_Buzon_Reyes_Hero.jpg" && bModified) {
+        await renderProductMockup(bCanvas, {
+          type: "buzon",
+          name: bName || "MATEO",
+          footerText: bFoot || "ORIENTE · 2026",
+          img: "img/01_Buzon_Reyes_Hero.jpg",
+        });
+        bCanvas.hidden = false;
+        $("live-badge-buzon").hidden = false;
+      } else {
+        bCanvas.hidden = true;
+        $("live-badge-buzon").hidden = true;
+      }
+
+      // 3. Árbol en vivo (si está en la foto principal y cambió el texto de la base)
+      const aName = ($("in-arbol-name").value || "").trim();
+      const aCanvas = $("canvas-arbol");
+      if (activeArbolThumb === "img/04_Arbol_Navidad_Hero.jpg" && aName && aName.toLowerCase() !== "familia pérez") {
+        await renderProductMockup(aCanvas, {
+          type: "arbol",
+          name: aName,
+          img: "img/04_Arbol_Navidad_Hero.jpg",
+        });
+        aCanvas.hidden = false;
+        $("live-badge-arbol").hidden = false;
+      } else {
+        aCanvas.hidden = true;
+        $("live-badge-arbol").hidden = true;
+      }
+    }
+
+    // ---- Inicializar selector visual de los 8 colgantes ----
+    function initOrnamentPicker() {
+      const grid = $("ornament-grid");
+      const sel = $("in-colg-design");
+      grid.innerHTML = "";
+      sel.innerHTML = "";
+
+      for (const o of ORNAMENTS) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "ornament-tile" + (o.id === selectedOrnamentId ? " selected" : "");
+        btn.dataset.ornamentId = o.id;
+        btn.setAttribute("role", "radio");
+        btn.setAttribute("aria-checked", String(o.id === selectedOrnamentId));
+        btn.innerHTML = `<img src="${o.img}" alt="${esc(o.label)} (modelo 3D real)" loading="lazy"><span>${esc(o.short)}</span>`;
+        btn.addEventListener("click", () => selectOrnament(o.id));
+        grid.appendChild(btn);
+
+        const opt = document.createElement("option");
+        opt.value = o.id;
+        opt.textContent = `${o.emoji} ${o.label} (3,99 €)`;
+        sel.appendChild(opt);
+      }
+
+      sel.addEventListener("change", () => selectOrnament(sel.value));
+      selectOrnament(selectedOrnamentId);
+    }
+
+    function selectOrnament(id) {
+      const o = ORNAMENTS.find((x) => x.id === id) || ORNAMENTS[0];
+      selectedOrnamentId = o.id;
+      $("in-colg-design").value = o.id;
+      $("img-colgantes").src = o.img;
+      $("img-colgantes").alt = `Colgante 3D real: ${o.label} (ej. ${o.sample})`;
+      $("stage-colgantes").dataset.zoomSrc = o.img;
+      $("stage-colgantes").dataset.zoomCaption = `${o.label} — Modelo 3D real (ejemplo: "${o.sample}") · 3,99 €/ud`;
+      $("tag-colgante-name").textContent = `${o.emoji} ${o.label}`;
+      $("in-colg-name").placeholder = `Ej. ${o.sample} (nombre para ${o.short})`;
+
+      document.querySelectorAll(".ornament-tile").forEach((b) => {
+        const active = b.dataset.ornamentId === o.id;
+        b.classList.toggle("selected", active);
+        b.setAttribute("aria-checked", String(active));
+      });
+      refreshLivePreviews();
+    }
+
+    // ---- Cálculos del kit ----
+    function calcKit() {
+      const colgantes = kitItems.filter((i) => i.type === "colgante");
+      const buzones = kitItems.filter((i) => i.type === "buzon");
+      const arboles = kitItems.filter((i) => i.type === "arbol");
+
+      const subtotal = kitItems.reduce((acc, i) => acc + i.unitPrice, 0);
+      const hasDiscount = subtotal >= STORE_CONFIG.discountThreshold;
+      const discountAmount = hasDiscount ? subtotal * STORE_CONFIG.discountRate : 0;
+      const total = subtotal - discountAmount;
+
+      const colgCount = colgantes.length;
+      const hasOtherProduct = buzones.length > 0 || arboles.length > 0;
+      const unlockedByOther = hasOtherProduct && Math.round(subtotal * 100) > 1999;
+      const colgMinOk = colgCount === 0 || colgCount >= STORE_CONFIG.colgantesMinQty || unlockedByOther;
+      const colgMissing = !colgMinOk ? (STORE_CONFIG.colgantesMinQty - colgCount) : 0;
+      const canSubmit = kitItems.length > 0 && colgMinOk;
+
+      return { colgantes, buzones, arboles, subtotal, hasDiscount, discountAmount, total, colgCount, hasOtherProduct, unlockedByOther, colgMinOk, colgMissing, canSubmit };
+    }
+
+    function buildKitMessage(stats) {
+      if (!kitItems.length) return "";
+      const lines = [
+        "¡Hola Maker Bros! 🎄✨ Aquí tenéis mi kit personalizado del catálogo:",
+        "",
+      ];
+
+      if (stats.colgantes.length) {
+        const subC = stats.colgantes.length * STORE_CONFIG.prices.colgante;
+        lines.push(`🐾 COLGANTES PERSONALIZADOS (${stats.colgantes.length} uds × ${eur(STORE_CONFIG.prices.colgante)} = ${eur(subC)}):`);
+        stats.colgantes.forEach((c, idx) => {
+          lines.push(`  ${idx + 1}. ${c.designLabel} — Nombre: "${c.name}"`);
+        });
+        lines.push("");
+      }
+
+      if (stats.buzones.length) {
+        const subB = stats.buzones.length * STORE_CONFIG.prices.buzon;
+        lines.push(`👑 BUZÓN REAL REYES MAGOS (${stats.buzones.length} ${stats.buzones.length === 1 ? "ud" : "uds"} × ${eur(STORE_CONFIG.prices.buzon)} = ${eur(subB)}):`);
+        stats.buzones.forEach((b, idx) => {
+          const foot = b.footerText || "ORIENTE · 2026";
+          lines.push(`  ${idx + 1}. Placa: "${b.name}" · Mensaje inferior: "${foot}"`);
+        });
+        lines.push("");
+      }
+
+      if (stats.arboles.length) {
+        const subA = stats.arboles.length * STORE_CONFIG.prices.arbol;
+        lines.push(`🎄 ÁRBOL DE NAVIDAD 3D (${stats.arboles.length} ${stats.arboles.length === 1 ? "ud" : "uds"} × ${eur(STORE_CONFIG.prices.arbol)} = ${eur(subA)}):`);
+        stats.arboles.forEach((a, idx) => {
+          lines.push(`  ${idx + 1}. Base dorada: "${a.name}" (${a.withStar ? "Con estrella dorada" : "Sin estrella"})`);
+        });
+        lines.push("");
+      }
+
+      lines.push(`💰 Subtotal: ${eur(stats.subtotal)}`);
+      if (stats.hasDiscount) {
+        lines.push(`🎁 Descuento 15% (+50 €): -${eur(stats.discountAmount)}`);
+      }
+      lines.push(`✅ TOTAL ESTIMADO: ${eur(stats.total)}`);
+      lines.push("");
+      lines.push("¿Me confirmáis disponibilidad y vista previa 3D antes de imprimir? ¡Gracias!");
+      return lines.join("\n");
+    }
+
+    // ---- Render completo de UI ----
+    function renderAll() {
+      const bName = ($("in-buzon-name").value || "MATEO").trim() || "MATEO";
+      const bFoot = ($("in-buzon-footer").value || "ORIENTE · 2026").trim() || "ORIENTE · 2026";
+      $("price-buzon").textContent = eur(STORE_CONFIG.prices.buzon);
+      $("prev-buzon").innerHTML = `Placa: <strong>${esc(bName)}</strong> · Inferior: <strong>${esc(bFoot)}</strong>`;
+
+      const aName = ($("in-arbol-name").value || "Familia Pérez").trim() || "Familia Pérez";
+      const aStar = $("in-arbol-star").checked ? "Con estrella dorada" : "Sin estrella";
+      $("price-arbol").textContent = eur(STORE_CONFIG.prices.arbol);
+      $("prev-arbol").innerHTML = `Base dorada: <strong>${esc(aName)}</strong> · ${aStar}`;
+
+      const stats = calcKit();
+
+      // Barra de progreso mínimo 5 colgantes (o desbloqueado al superar 19,99 € con otro producto)
+      const minBox = $("colg-min-box");
+      const minAchieved = stats.colgCount >= STORE_CONFIG.colgantesMinQty || (stats.colgCount > 0 && stats.unlockedByOther);
+      const minPct = minAchieved ? 100 : Math.min(100, Math.round((stats.colgCount / STORE_CONFIG.colgantesMinQty) * 100));
+      $("colg-min-bar").style.width = `${minPct}%`;
+      $("colg-min-bar").classList.toggle("ok", minAchieved);
+      minBox.classList.toggle("ok", minAchieved);
+
+      if (stats.colgCount === 0) {
+        $("colg-min-text").textContent = stats.hasOtherProduct && Math.round(stats.subtotal * 100) >= 1999
+          ? "✓ Puedes añadir desde 1 colgante (sin mínimo de 5)"
+          : `Mínimo solo colgantes: 0 / ${STORE_CONFIG.colgantesMinQty} uds (o > 19,99 € con otro producto)`;
+        $("colg-min-badge").textContent = "3,99 €/ud";
+      } else if (stats.unlockedByOther && stats.colgCount < STORE_CONFIG.colgantesMinQty) {
+        $("colg-min-text").textContent = `✓ Sin mínimo de 5 (tu pedido supera 19,99 € con otro producto) · ${stats.colgCount} ${stats.colgCount === 1 ? "ud" : "uds"}`;
+        $("colg-min-badge").textContent = eur(stats.colgCount * STORE_CONFIG.prices.colgante);
+      } else if (stats.colgCount < STORE_CONFIG.colgantesMinQty) {
+        $("colg-min-text").textContent = `Llevas ${stats.colgCount} / ${STORE_CONFIG.colgantesMinQty} colgantes · Te faltan ${stats.colgMissing} más`;
+        $("colg-min-badge").textContent = eur(stats.colgCount * STORE_CONFIG.prices.colgante);
+      } else {
+        $("colg-min-text").textContent = `✓ Mínimo cumplido: ${stats.colgCount} colgantes en tu kit`;
+        $("colg-min-badge").textContent = eur(stats.colgCount * STORE_CONFIG.prices.colgante);
+      }
+
+      // Banner de descuento 15% a partir de 50 €
+      const discBanner = $("discount-banner");
+      const discPct = Math.min(100, Math.round((stats.subtotal / STORE_CONFIG.discountThreshold) * 100));
+      $("discount-bar").style.width = `${discPct}%`;
+      $("discount-bar").classList.toggle("ok", stats.hasDiscount);
+      discBanner.classList.toggle("unlocked", stats.hasDiscount);
+
+      if (stats.hasDiscount) {
+        $("discount-text").innerHTML = `🎉 <strong>¡15% DE DESCUENTO APLICADO!</strong> Ahorras <strong>-${eur(stats.discountAmount)}</strong> en toda tu compra.`;
+        $("discount-pct").textContent = "15% OFF";
+      } else {
+        const missing = Math.max(0, STORE_CONFIG.discountThreshold - stats.subtotal);
+        $("discount-text").innerHTML = `🎁 Te faltan <strong>${eur(missing)}</strong> para desbloquear un <strong>15% de descuento</strong> en toda tu compra.`;
+        $("discount-pct").textContent = `${discPct}%`;
+      }
+
+      // Lista de artículos en el kit
+      const list = $("kit-list");
+      $("btn-clear-kit").hidden = kitItems.length === 0;
+      $("btn-preview-kit").hidden = kitItems.length === 0;
+      if (!kitItems.length) {
+        list.innerHTML = `<div class="kit-empty">Tu kit está vacío todavía. Añade colgantes (mín. 5 uds), un Buzón de los Reyes o un Árbol 3D arriba para generar tu resumen automático y ver cómo quedan con tus nombres.</div>`;
+      } else {
+        list.innerHTML = kitItems.map((item) => {
+          let title = "";
+          let meta = "";
+          if (item.type === "colgante") {
+            title = `Colgante · ${esc(item.designLabel)}`;
+            meta = `Nombre: <strong>"${esc(item.name)}"</strong>`;
+          } else if (item.type === "buzon") {
+            title = "Buzón Real de los Reyes Magos";
+            meta = `Placa: <strong>"${esc(item.name)}"</strong> · Inferior: <strong>"${esc(item.footerText || "ORIENTE · 2026")}"</strong>`;
+          } else {
+            title = "Árbol de Navidad Personalizado 3D";
+            meta = `Base: <strong>"${esc(item.name)}"</strong> · ${item.withStar ? "Con estrella" : "Sin estrella"}`;
+          }
+          const thumbSrc = item.previewUrl || item.img;
+          return `
+            <div class="kit-item">
+              <img src="${thumbSrc}" alt="${title}" data-preview-item="${item.id}" style="cursor:zoom-in;" title="Pulsa para ver tu vista previa grande">
+              <div class="kit-item-info">
+                <span class="kit-item-title">${title}</span>
+                <span class="kit-item-meta">${meta}</span>
+              </div>
+              <div class="kit-item-right">
+                <span class="kit-item-price">${eur(item.unitPrice)}</span>
+                <button type="button" class="kit-remove-btn" data-remove-id="${item.id}" aria-label="Quitar artículo">✕</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      // Aviso de mínimo de colgantes si no cumple ni las 5 uds ni el desbloqueo (>19,99 € con otro producto)
+      const warn = $("kit-min-warning");
+      if (!stats.colgMinOk) {
+        warn.hidden = false;
+        if (stats.hasOtherProduct) {
+          const faltanEur = Math.max(0.01, 20.0 - stats.subtotal);
+          warn.innerHTML = `⚠️ Tu pedido suma <strong>${eur(stats.subtotal)}</strong>. Añade solo <strong>1 colgante más</strong> (o supera los <strong>19,99 €</strong> en total) para enviar tu kit sin necesidad de llegar a 5 colgantes.`;
+        } else {
+          warn.innerHTML = `⚠️ <strong>Te faltan ${stats.colgMissing} ${stats.colgMissing === 1 ? "colgante" : "colgantes"}</strong> para el mínimo de <strong>5 unidades</strong> — o añade un <strong>Buzón</strong> / <strong>Árbol 3D</strong> para superar <strong>19,99 €</strong> y llevarte los colgantes que quieras.`;
+        }
+      } else {
+        warn.hidden = true;
+      }
+
+      // Totales y vista previa del mensaje
+      $("kit-totals").hidden = kitItems.length === 0;
+      $("summary-wrap").hidden = kitItems.length === 0;
+      $("tot-subtotal").textContent = eur(stats.subtotal);
+      $("tot-discount-row").hidden = !stats.hasDiscount;
+      $("tot-discount").textContent = `-${eur(stats.discountAmount)}`;
+      $("tot-final").textContent = eur(stats.total);
+
+      const msg = buildKitMessage(stats);
+      $("summary-preview").textContent = msg;
+
+      // Botones de envío
+      const waBtn = $("btn-send-wa");
+      const igBtn = $("btn-send-ig");
+      const cpBtn = $("btn-copy-only");
+      if (stats.canSubmit) {
+        waBtn.href = waUrl(msg);
+        waBtn.target = "_blank";
+        waBtn.rel = "noopener";
+        waBtn.removeAttribute("aria-disabled");
+        igBtn.disabled = false;
+        cpBtn.disabled = false;
+      } else {
+        waBtn.href = "#mi-kit";
+        waBtn.removeAttribute("target");
+        waBtn.setAttribute("aria-disabled", "true");
+        igBtn.disabled = true;
+        cpBtn.disabled = true;
+      }
+
+      // Contadores header + barra fija inferior
+      $("top-kit-count").textContent = String(kitItems.length);
+      $("sticky-total").textContent = kitItems.length
+        ? `Tu kit: ${kitItems.length} ${kitItems.length === 1 ? "pieza" : "piezas"} · ${eur(stats.total)}`
+        : "Tu kit: 0 piezas · 0,00 €";
+      $("sticky-sub").textContent = stats.hasDiscount
+        ? `🎉 15% DTO. aplicado (-${eur(stats.discountAmount)})`
+        : (!stats.colgMinOk
+            ? (stats.hasOtherProduct ? `Supera 19,99 € para enviar sin mín. de 5` : `Faltan ${stats.colgMissing} colgantes (o >19,99 € con otro prod.)`)
+            : `Te faltan ${eur(Math.max(0, STORE_CONFIG.discountThreshold - stats.subtotal))} para 15% DTO.`);
+
+      refreshLivePreviews();
+    }
+
+    // ---- Modal de Vista Previa Personalizada de TODO el Kit ----
+    async function openKitPreviewModal() {
+      if (!kitItems.length) return;
+      const grid = $("kit-modal-grid");
+      grid.innerHTML = `<p style="color:var(--ink-muted); grid-column:1/-1; text-align:center;">Generando vista previa con tus nombres...</p>`;
+      const stats = calcKit();
+      $("kit-modal-total").textContent = `${kitItems.length} ${kitItems.length === 1 ? "pieza" : "piezas"} · Total: ${eur(stats.total)}${stats.hasDiscount ? " (15% DTO. incluido)" : ""}`;
+      $("kit-preview-modal").showModal();
+
+      const cardsHtml = [];
+      for (const item of kitItems) {
+        const url = await makePreviewDataUrl(item, 560);
+        item.previewUrl = url;
+        let title = "", sub = "";
+        if (item.type === "colgante") {
+          title = `Colgante · ${esc(item.designLabel)}`;
+          sub = `"${esc(item.name)}" · ${eur(item.unitPrice)}`;
+        } else if (item.type === "buzon") {
+          title = "Buzón Real Reyes Magos";
+          sub = `"${esc(item.name)}" · ${esc(item.footerText || "ORIENTE · 2026")}`;
+        } else {
+          title = "Árbol de Navidad 3D";
+          sub = `"${esc(item.name)}" · ${eur(item.unitPrice)}`;
+        }
+        cardsHtml.push(`
+          <div class="kit-preview-card">
+            <img src="${url}" alt="${title}">
+            <div class="kit-preview-meta">
+              <strong>${title}</strong>
+              <span>${sub}</span>
+            </div>
+          </div>
+        `);
+      }
+      grid.innerHTML = cardsHtml.join("");
+      renderAll();
+    }
+
+    // ---- Acciones de añadir / quitar del kit ----
+    async function addColgante() {
+      const o = ORNAMENTS.find((x) => x.id === selectedOrnamentId) || ORNAMENTS[0];
+      const rawName = ($("in-colg-name").value || "").trim();
+      if (!rawName) {
+        $("in-colg-name").focus();
+        showToast("Escribe el nombre para este colgante primero");
+        return;
+      }
+      const item = {
+        id: `c_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        type: "colgante",
+        designId: o.id,
+        designLabel: o.label,
+        name: rawName,
+        img: o.img,
+        unitPrice: STORE_CONFIG.prices.colgante,
+      };
+      item.previewUrl = await makePreviewDataUrl(item, 320);
+      kitItems.push(item);
+      saveKit();
+      $("in-colg-name").value = "";
+      $("in-colg-name").focus();
+      renderAll();
+      const count = kitItems.filter((i) => i.type === "colgante").length;
+      showToast(count < STORE_CONFIG.colgantesMinQty
+        ? `✓ "${rawName}" añadido · Llevas ${count}/5 colgantes`
+        : `✓ "${rawName}" añadido a tu kit (${count} colgantes)`);
+    }
+
+    async function addBuzon() {
+      const name = ($("in-buzon-name").value || "").trim();
+      const footerText = ($("in-buzon-footer").value || "ORIENTE · 2026").trim() || "ORIENTE · 2026";
+      if (!name) {
+        $("in-buzon-name").focus();
+        showToast("Escribe el nombre para el Buzón primero");
+        return;
+      }
+      const item = {
+        id: `b_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        type: "buzon",
+        name,
+        footerText,
+        img: "img/01_Buzon_Reyes_Hero.jpg",
+        unitPrice: STORE_CONFIG.prices.buzon,
+      };
+      item.previewUrl = await makePreviewDataUrl(item, 320);
+      kitItems.push(item);
+      saveKit();
+      renderAll();
+      showToast(`✓ Buzón "${name}" añadido a tu kit (19,99 €)`);
+    }
+
+    async function addArbol() {
+      const name = ($("in-arbol-name").value || "").trim();
+      if (!name) {
+        $("in-arbol-name").focus();
+        showToast("Escribe el apellido o texto para la base del Árbol");
+        return;
+      }
+      const item = {
+        id: `a_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        type: "arbol",
+        name,
+        withStar: $("in-arbol-star").checked,
+        img: "img/04_Arbol_Navidad_Hero.jpg",
+        unitPrice: STORE_CONFIG.prices.arbol,
+      };
+      item.previewUrl = await makePreviewDataUrl(item, 320);
+      kitItems.push(item);
+      saveKit();
+      renderAll();
+      showToast(`✓ Árbol "${name}" añadido a tu kit (14,99 €)`);
+    }
+
+    // ---- Event listeners ----
+    $("btn-add-colgante").addEventListener("click", addColgante);
+    $("in-colg-name").addEventListener("input", refreshLivePreviews);
+    $("in-colg-name").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); addColgante(); } });
+    $("btn-add-buzon").addEventListener("click", addBuzon);
+    $("btn-add-arbol").addEventListener("click", addArbol);
+    $("in-buzon-name").addEventListener("input", renderAll);
+    $("in-buzon-footer").addEventListener("input", renderAll);
+    $("in-arbol-name").addEventListener("input", renderAll);
+    $("in-arbol-star").addEventListener("change", renderAll);
+
+    $("kit-list").addEventListener("click", (e) => {
+      const rem = e.target.closest("[data-remove-id]");
+      if (rem) {
+        kitItems = kitItems.filter((i) => i.id !== rem.dataset.removeId);
+        saveKit();
+        renderAll();
+        return;
+      }
+      const prev = e.target.closest("[data-preview-item]");
+      if (prev) openKitPreviewModal();
+    });
+
+    $("btn-preview-kit").addEventListener("click", openKitPreviewModal);
+    $("kit-modal-close").addEventListener("click", () => $("kit-preview-modal").close());
+    $("kit-modal-done").addEventListener("click", () => $("kit-preview-modal").close());
+    $("kit-preview-modal").addEventListener("click", (e) => { if (e.target === $("kit-preview-modal")) $("kit-preview-modal").close(); });
+
+    $("btn-clear-kit").addEventListener("click", () => {
+      kitItems = [];
+      saveKit();
+      renderAll();
+      showToast("Kit vaciado");
+    });
+
+    const scrollToKit = () => $("mi-kit").scrollIntoView({ behavior: "smooth", block: "start" });
+    $("jump-to-kit").addEventListener("click", scrollToKit);
+    $("sticky-open-kit").addEventListener("click", scrollToKit);
+
+    // Copiar resumen + Instagram DM
+    async function copySummary(openIg) {
+      const stats = calcKit();
+      if (!stats.canSubmit) return;
+      const msg = buildKitMessage(stats);
+      try {
+        await navigator.clipboard.writeText(msg);
+        showToast(openIg ? "✓ Resumen copiado · Pégalo en nuestro DM de Instagram" : "✓ Resumen copiado al portapapeles");
+      } catch {
+        showToast(openIg ? "Abriendo Instagram · Copia el resumen de arriba" : "Selecciona y copia el resumen de arriba");
+      }
+      if (openIg) setTimeout(() => window.open(igUrl(), "_blank", "noopener"), 650);
+    }
+    $("btn-send-ig").addEventListener("click", () => copySummary(true));
+    $("btn-copy-only").addEventListener("click", () => copySummary(false));
+
+    // Filter chips
+    document.querySelectorAll(".chip[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const f = btn.dataset.filter;
+        document.querySelectorAll(".chip[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        document.querySelectorAll(".product-card").forEach((card) => {
+          card.hidden = f !== "all" && card.dataset.product !== f;
+        });
+      });
+    });
+
+    // Gallery thumbnails (Buzón y Árbol)
+    document.querySelectorAll(".thumbs").forEach((wrap) => {
+      const targetId = wrap.dataset.target;
+      const mainImg = $(targetId);
+      const stage = mainImg?.closest(".gallery-stage");
+      wrap.addEventListener("click", (e) => {
+        const btn = e.target.closest(".thumb-btn");
+        if (!btn || !mainImg) return;
+        wrap.querySelectorAll(".thumb-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        mainImg.src = btn.dataset.src;
+        if (targetId === "img-buzon") activeBuzonThumb = btn.dataset.src;
+        if (targetId === "img-arbol") activeArbolThumb = btn.dataset.src;
+        if (stage) {
+          stage.dataset.zoomSrc = btn.dataset.src;
+          stage.dataset.zoomCaption = btn.dataset.caption || "";
+        }
+        refreshLivePreviews();
+      });
+    });
+
+    // Native <dialog> lightbox (muestra el canvas personalizado si está activo)
+    const dlg = $("photo-lightbox");
+    document.querySelectorAll(".gallery-stage").forEach((stage) => {
+      stage.addEventListener("click", () => {
+        const liveCanvas = stage.querySelector("canvas.live-mockup");
+        if (liveCanvas && !liveCanvas.hidden) {
+          $("lightbox-img").src = liveCanvas.toDataURL("image/jpeg", 0.92);
+          $("lightbox-caption").textContent = "✨ Vista previa orientativa con tu personalización";
+        } else {
+          $("lightbox-img").src = stage.dataset.zoomSrc || stage.querySelector("img").src;
+          $("lightbox-caption").textContent = stage.dataset.zoomCaption || "";
+        }
+        dlg.showModal();
+      });
+    });
+    $("lightbox-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
+    // Re-renderizar cuando cargue la fuente Pacifico para máxima fidelidad
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => refreshLivePreviews());
+    }
+
+    initOrnamentPicker();
+    renderAll();
+  </script>
+</body>
+</html>
